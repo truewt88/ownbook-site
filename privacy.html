@@ -66,6 +66,7 @@
     <p>Ownbook works offline. It connects to the internet only in these cases:</p>
     <ul>
       <li><b>Share prices.</b> If you track investments, the app asks Yahoo Finance for prices of the symbols you hold (for example <code>D05.SI</code>). Only the symbols are sent, never your amounts or other data.</li>
+      <li><b>Coin prices Yahoo doesn't have.</b> For a coin Yahoo Finance has no price for, the app asks Binance's public price data instead (for example <code>TAOUSDT</code>). Again only the symbol is sent.</li>
       <li><b>Update check</b> (Windows version downloaded from this website). The app checks for a newer version. Versions from the Microsoft Store and Google Play are updated by the store instead.</li>
       <li><b>Optional AI help with statement layouts.</b> Only if you add your own Anthropic API key in Settings and choose to use it: the first rows of the statement file you are setting up are sent to Anthropic to work out its columns. This is off unless you turn it on.</li>
     </ul>
